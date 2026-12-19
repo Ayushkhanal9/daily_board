@@ -1,0 +1,43 @@
+{
+  "name": "daily-board",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Daily Board: job search and portfolio dashboard (React + TypeScript + Vite).",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "check:data": "node scripts/check-data.mjs",
+    "match": "node scripts/match-resume.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
+    "georgia": "node scripts/georgia-jobs.mjs",
+    "federal": "node scripts/federal-jobs.mjs",
+    "health": "node scripts/health-import.mjs",
+    "zip-applied": "node scripts/applied-import.mjs --site ziprecruiter",
+    "glassdoor-applied": "node scripts/applied-import.mjs --site glassdoor",
+    "role-skip": "node scripts/role-skip.mjs build",
+    "role-spares": "node scripts/role-skip.mjs spares"
+  },
+  "dependencies": {
+    "d3-array": "^3.2.4",
+    "d3-scale": "^4.0.2",
+    "d3-shape": "^3.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/d3-array": "^3.2.2",
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.2.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5"
+  }
+}

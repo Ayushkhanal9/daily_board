@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# The board's real data is personal (applications, holdings, email subjects).
+# It lives on disk for the local app but stays out of git history.
+public/data/*.json
+
+# Your resume and the full job postings used for resume matching.
+# Read only by scripts on this Mac; never served to the browser or committed.
+private/
+
+# Editor and OS clutter
+.DS_Store
+*.log
+.vite/
+.claude/settings.local.json
+
+# Personal setup: your own notes for Claude, your preview config and your API key.
+CLAUDE.local.md
+.claude/launch.json
+.env
